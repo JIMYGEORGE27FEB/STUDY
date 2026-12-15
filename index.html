@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jimy George — Skill Developer | Portfolio</title>
+  <meta name="description" content="Portfolio of Jimy George, a Skill Developer from Uzhavoor, Kottayam. Skill lover looking forward to learning new skills and crafting clean, accessible web experiences.">
+  <meta name="author" content="Jimy George">
+  <meta name="keywords" content="Jimy George, Skill Developer, Portfolio, Uzhavoor, Kottayam, Web Development, HTML, CSS, JavaScript">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jimy George — Skill Developer">
+  <meta property="og:description" content="Skill lover looking forward for learning new skills. Based in Uzhavoor, Kottayam.">
+  <meta property="og:locale" content="en_IN">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts with system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Jimy George home">
+        <span class="brand-mark" aria-hidden="true">JG</span>
+        <span class="brand-text">Jimy George</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#hero">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#journey">Journey</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for collaborations &amp; learning opportunities</span>
+          </div>
+
+          <p class="hero-role font-mono">SKILL DEVELOPER</p>
+          <h1 class="hero-title" id="hero-heading">
+            Hi, I&rsquo;m <span class="accent-text">Jimy George</span>.
+          </h1>
+          <p class="hero-tagline">
+            Skill lover looking forward for learning new skills &mdash; building clean, thoughtful, and resilient digital experiences from <strong class="inline-strong">Uzhavoor, Kottayam</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+
+          <ul class="hero-meta-links" aria-label="Profile links">
+            <li>
+              <a href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/jimy-george-160003167/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li class="location-pill">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Uzhavoor, Kottayam</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-visual reveal" aria-label="Profile overview card">
+          <div class="profile-card">
+            <div class="profile-artwork">
+              <img
+                src="assets/avatar-emblem.svg"
+                alt="Geometric monogram emblem representing Jimy George"
+                width="400"
+                height="400"
+              >
+            </div>
+            <div class="profile-card-footer">
+              <div class="stat-item">
+                <span class="stat-label font-mono">ROLE</span>
+                <span class="stat-value">Skill Developer</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-label font-mono">MINDSET</span>
+                <span class="stat-value">Lifelong Learner</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index font-mono">01 / ABOUT</span>
+          <h2 class="section-title" id="about-heading">Curiosity turns challenges into craft.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              I&rsquo;m <strong>Jimy George</strong>, a dedicated <strong>Skill Developer</strong> based in <strong>Uzhavoor, Kottayam</strong>. Driven by curiosity and a genuine love for mastering new skills, I enjoy turning complex ideas into clear, practical, and dependable solutions.
+            </p>
+            <p>
+              Whether I&rsquo;m strengthening core web fundamentals, experimenting with interactive user interfaces, or exploring new tools and workflows, I focus on deliberate practice, clean structure, and continuous improvement. Every project is an opportunity to learn faster, build smarter, and share knowledge.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-chip">
+                <span class="font-mono highlight-num">01</span>
+                <span>Continuous Skill Growth</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="font-mono highlight-num">02</span>
+                <span>Clean &amp; Accessible Craft</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="font-mono highlight-num">03</span>
+                <span>Practical Problem Solving</span>
+              </div>
+            </div>
+          </div>
+
+          <dl class="about-details-card reveal">
+            <div class="detail-row">
+              <dt>Full Name</dt>
+              <dd>Jimy George</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Title</dt>
+              <dd>Skill Developer</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Location</dt>
+              <dd>Uzhavoor, Kottayam</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:jimygeorge27feb@gmail.com">jimygeorge27feb@gmail.com</a></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Focus</dt>
+              <dd>Skill Mastery &amp; Web Craft</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <!-- NOTE: Customize the skill groups and tags below to match your exact toolset. -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index font-mono">02 / SKILLS</span>
+          <h2 class="section-title" id="skills-heading">Core Capabilities &amp; Toolkit</h2>
+          <p class="section-subtitle">
+            A balanced mix of foundational web engineering, UI craft, and lifelong learning practices.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="skill-card-title">Static Web Foundations</h3>
+            <p class="skill-card-desc">
+              Building fast, framework-free websites with clean semantics, modern layouts, and zero unnecessary dependencies.
+            </p>
+            <ul class="tag-list" aria-label="Static web foundation skills">
+              <li>Semantic HTML5</li>
+              <li>Modern CSS3</li>
+              <li>Flexbox &amp; Grid</li>
+              <li>Responsive Design</li>
+              <li>Web Accessibility</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="skill-card-title">Interactive Logic &amp; UI</h3>
+            <p class="skill-card-desc">
+              Creating intuitive, accessible user interactions, dynamic filtering, and client-side validation in pure JavaScript.
+            </p>
+            <ul class="tag-list" aria-label="Interactive logic skills">
+              <li>Vanilla JavaScript (ES6+)</li>
+              <li>DOM Manipulation</li>
+              <li>Form Validation</li>
+              <li>UI/UX Thinking</li>
+              <li>Design Systems</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3 class="skill-card-title">Workflow &amp; Skill Growth</h3>
+            <p class="skill-card-desc">
+              Adapting quickly to new domains, collaborating cleanly with version control, and documenting learning outcomes.
+            </p>
+            <ul class="tag-list" aria-label="Workflow and growth skills">
+              <li>Git &amp; GitHub</li>
+              <li>Problem Solving</li>
+              <li>Technical Documentation</li>
+              <li>Rapid Upskilling</li>
+              <li>Team Collaboration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- NOTE: Replace these starter showcase projects with your own live projects and repository links. -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index font-mono">03 / PROJECTS</span>
+            <h2 class="section-title" id="projects-heading">Featured Work &amp; Skill Labs</h2>
+            <p class="section-subtitle">
+              Starter showcase projects built to demonstrate static architecture, interactive tooling, and deliberate practice.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
+            <button type="button" class="filter-btn" data-filter="learning" aria-pressed="false">Learning</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <img
+                src="assets/project-skill-tracker.svg"
+                alt="Preview illustration of SkillPath Tracker dashboard"
+                width="640"
+                height="380"
+                loading="lazy"
+              >
+              <span class="project-badge font-mono">Web</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">SkillPath Tracker</h3>
+              <p class="project-desc">
+                A personal skill-building dashboard to log daily practice milestones, visual streaks, and learning goals using local storage.
+              </p>
+              <ul class="project-tech font-mono" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>Vanilla JS</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-link project-detail-btn"
+                  data-project="skillpath"
+                >
+                  View Details
+                </button>
+                <a class="btn-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tools">
+            <div class="project-thumb">
+              <img
+                src="assets/project-design-kit.svg"
+                alt="Preview illustration of Zero-Dependency UI Pattern Kit"
+                width="640"
+                height="380"
+                loading="lazy"
+              >
+              <span class="project-badge font-mono">Tools</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Zero-Dependency UI Kit</h3>
+              <p class="project-desc">
+                A reusable collection of accessible modals, theme switchers, and responsive card layouts written purely in CSS3 and ES6.
+              </p>
+              <ul class="project-tech font-mono" aria-label="Technologies used">
+                <li>CSS Variables</li>
+                <li>ARIA</li>
+                <li>ES6 Modules</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-link project-detail-btn"
+                  data-project="uikit"
+                >
+                  View Details
+                </button>
+                <a class="btn-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tools">
+            <div class="project-thumb">
+              <img
+                src="assets/project-workflow-cli.svg"
+                alt="Preview illustration of Focus Sprint Planner"
+                width="640"
+                height="380"
+                loading="lazy"
+              >
+              <span class="project-badge font-mono">Tools</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Focus Sprint Planner</h3>
+              <p class="project-desc">
+                Lightweight browser-based study timer and task queue designed for distraction-free upskilling sessions.
+              </p>
+              <ul class="project-tech font-mono" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>LocalStorage</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-link project-detail-btn"
+                  data-project="sprint"
+                >
+                  View Details
+                </button>
+                <a class="btn-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="learning">
+            <div class="project-thumb">
+              <img
+                src="assets/project-learning-atlas.svg"
+                alt="Preview illustration of Learning Atlas static notes hub"
+                width="640"
+                height="380"
+                loading="lazy"
+              >
+              <span class="project-badge font-mono">Learning</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Learning Atlas Notes</h3>
+              <p class="project-desc">
+                A curated static knowledge base organizing web standards, keyboard shortcuts, and skill-development roadmaps.
+              </p>
+              <ul class="project-tech font-mono" aria-label="Technologies used">
+                <li>Semantic HTML</li>
+                <li>Search Filter</li>
+                <li>Print Styles</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn-link project-detail-btn"
+                  data-project="atlas"
+                >
+                  View Details
+                </button>
+                <a class="btn-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Learning Journey Section -->
+    <!-- NOTE: Update these timeline entries with your formal education, certifications, or work history. -->
+    <section class="section" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index font-mono">04 / JOURNEY</span>
+          <h2 class="section-title" id="journey-heading">Learning &amp; Growth Timeline</h2>
+          <p class="section-subtitle">
+            Milestones shaped by curiosity, hands-on practice, and a commitment to developing practical skills.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <span class="timeline-date font-mono">Present &bull; Ongoing</span>
+              <h3 class="timeline-title">Skill Developer &amp; Independent Learner</h3>
+              <p class="timeline-org">Uzhavoor, Kottayam</p>
+              <ul class="timeline-notes">
+                <li>Building real-world static web applications with semantic HTML5, modern CSS3, and vanilla JavaScript.</li>
+                <li>Practicing accessible UI design, responsive grids, and structured problem-solving workflows.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <span class="timeline-date font-mono">Milestone &bull; Foundations</span>
+              <h3 class="timeline-title">Core Web &amp; Digital Craft Exploration</h3>
+              <p class="timeline-org">Self-Directed Study &amp; Open-Source Practice</p>
+              <ul class="timeline-notes">
+                <li>Deepened understanding of web standards, version control with Git/GitHub, and clean code structure.</li>
+                <li>Translated concepts into small, focused tools to reinforce each newly learned skill.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <span class="timeline-date font-mono">Next &bull; Horizon</span>
+              <h3 class="timeline-title">Expanding Technical &amp; Collaborative Horizons</h3>
+              <p class="timeline-org">Open to Projects, Mentorship &amp; New Challenges</p>
+              <ul class="timeline-notes">
+                <li>Looking forward to contributing to meaningful teams and learning emerging development skills.</li>
+                <li>Always eager to connect with fellow builders, mentors, and learners.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index font-mono">05 / CONTACT</span>
+          <h2 class="section-title" id="contact-heading">Let&rsquo;s Connect &amp; Grow Together</h2>
+          <p class="section-subtitle">
+            Have a project idea, learning opportunity, or just want to say hello? Reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3 class="contact-card-title">Direct Contact</h3>
+              <p class="contact-card-text">
+                Based in <strong>Uzhavoor, Kottayam</strong>. The quickest way to reach me is via email or LinkedIn.
+              </p>
+
+              <div class="email-copy-box">
+                <span class="email-address font-mono" id="email-text">jimygeorge27feb@gmail.com</span>
+                <button type="button" class="btn-copy" id="copy-email-btn" aria-label="Copy email address">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-email-label">Copy</span>
+                </button>
+              </div>
+              <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+
+              <div class="social-cards">
+                <a class="social-card-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <span class="font-mono">@JIMYGEORGE27FEB &nearr;</span>
+                </a>
+                <a class="social-card-link" href="https://www.linkedin.com/in/jimy-george-160003167/" target="_blank" rel="noopener noreferrer">
+                  <span>LinkedIn</span>
+                  <span class="font-mono">Jimy George &nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="e.g., Alex Thomas" required autocomplete="name">
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="sender-email">Your Email</label>
+                <input type="email" id="sender-email" name="email" placeholder="you@example.com" required autocomplete="email">
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Skill collaboration / Project inquiry" required>
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="5" placeholder="Tell me about your idea or opportunity..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <span>Send via Email Client</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Jimy George &bull; Uzhavoor, Kottayam. Built with static HTML, CSS &amp; Vanilla JS.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jimy-george-160003167/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:jimygeorge27feb@gmail.com">Email</a>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Project Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="modal-category font-mono" id="modal-category"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="modal-highlights">
+        <h4 class="modal-subtitle">Key Highlights</h4>
+        <ul id="modal-highlights-list"></ul>
+      </div>
+      <div class="modal-tech" id="modal-tech"></div>
+      <div class="modal-actions">
+        <a class="btn btn-primary" id="modal-github-link" href="https://github.com/JIMYGEORGE27FEB" target="_blank" rel="noopener noreferrer">
+          View on GitHub &nearr;
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-done-btn">Close</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
